@@ -16,6 +16,9 @@ const logoutBtn = document.getElementById("logout");
 const installBtn = document.getElementById("install");
 
 // ============================================================
+// SERVICE WORKER REGISTRATION
+if ("serviceWorker" in navigator) { window.addEventListener("load", () => { navigator.serviceWorker.register("/service-worker.js"); }); }
+
 // LOGIN
 // ------------------------------------------------------------
 // A simple sign-in: the user types their name and we save it
